@@ -1,0 +1,59 @@
+/* Основные цвета и отступы страницы */
+:root { --paper:#fbf8f4; --ink:#292426; --accent:#8b485b; --line:#e5d9d5; --soft:#f1e7e4; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; scroll-padding-top:88px; }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.65 Arial,sans-serif; }
+a { color:inherit; }
+.wrap { max-width:1060px; margin:auto; padding:0 32px; }
+header { position:sticky; top:0; z-index:2; background:var(--paper); border-bottom:1px solid var(--line); }
+.header-row,.footer-row { display:flex; justify-content:space-between; align-items:center; gap:20px; min-height:72px; }
+.brand { font:bold 30px Georgia,serif; text-decoration:none; }
+.brand span,h1 span { color:var(--accent); }
+nav { display:flex; flex-wrap:wrap; gap:24px; }
+nav a { text-decoration:none; font-size:14px; }
+nav a:hover, .contact-line a:hover { color:var(--accent); }
+.hero { display:grid; grid-template-columns:1.15fr 1fr; align-items:center; gap:64px; padding-top:65px; padding-bottom:65px; }
+.small { margin:0; color:var(--accent); }
+h1,h2 { font-family:Georgia,'Times New Roman',serif; font-weight:normal; line-height:1.08; margin:0 0 24px; }
+h1 { font-size:clamp(48px,7vw,94px); letter-spacing:-2px; }
+h2 { font-size:clamp(32px,4vw,43px); }
+.intro { max-width:480px; font-size:18px; margin:0 0 28px; }
+.button { display:inline-block; padding:12px 22px; background:var(--accent); color:white; border:1px solid var(--accent); text-decoration:none; font:inherit; cursor:pointer; }
+.button:hover { background:#713547; }
+.portrait img { display:block; width:100%; height:auto; }
+.band { background:var(--soft); padding:54px 0; }
+.about,.contact-grid { display:grid; grid-template-columns:1fr 1.4fr; gap:64px; }
+.about p:first-child,.contact-grid p:first-of-type { margin-top:0; }
+.details { color:var(--accent); font-size:14px; }
+.details span { padding:0 6px; }
+.section { padding-top:62px; padding-bottom:62px; }
+.section-intro { margin-top:-8px; }
+/* На широком экране 3 колонки, на узком 2 или 1. */
+.gallery { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; margin-top:28px; }
+figure { margin:0; border:1px solid var(--line); background:white; }
+figure img { width:100%; height:auto; display:block; aspect-ratio:3/2; object-fit:contain; }
+figcaption { padding:15px; border-top:1px solid var(--line); font-size:14px; }
+figcaption strong { font-size:16px; }
+form { display:grid; gap:8px; }
+form label { font-size:14px; }
+input,textarea { width:100%; padding:11px 12px; font:inherit; color:var(--ink); border:1px solid #bdaea9; background:var(--paper); border-radius:0; margin-bottom:6px; }
+textarea { resize:vertical; }
+input:focus,textarea:focus { outline:2px solid var(--accent); outline-offset:1px; }
+form button { justify-self:start; }
+#status { min-height:25px; font-size:14px; margin:0; }
+#status.error { color:#9c243c; }
+footer { border-top:1px solid var(--line); font-size:14px; }
+.socials { display:flex; gap:14px; }
+.socials a { display:grid; place-items:center; width:36px; height:36px; border:1px solid var(--line); }
+.socials svg { width:21px; height:21px; fill:var(--accent); }
+@media(max-width:800px) { .hero { gap:30px; } .about,.contact-grid { gap:28px; } .gallery { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:600px) { .wrap { padding-left:20px; padding-right:20px; } .header-row { flex-direction:column; gap:8px; padding-top:10px; padding-bottom:12px; } nav { gap:12px; justify-content:center; } nav a { font-size:13px; } .hero,.about,.contact-grid { grid-template-columns:1fr; gap:20px; } .hero { padding-top:35px; padding-bottom:35px; } .portrait { max-width:330px; } .band,.section { padding-top:36px; padding-bottom:36px; } h2 { margin-bottom:10px; } html { scroll-padding-top:100px; } figcaption { padding:10px; } }
+@media(max-width:380px) { .gallery { grid-template-columns:1fr; } }
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+
+/* Портрет и изображения галереи */
+.portrait { max-width:370px; justify-self:center; width:100%; }
+.portrait img { aspect-ratio:4/5; object-fit:cover; object-position:center 34%; }
+figure img { background:var(--soft); }
+figure img.gallery-photo { object-fit:cover; object-position:center 35%; }
+@media(max-width:600px) { .portrait { max-width:300px; justify-self:start; } }

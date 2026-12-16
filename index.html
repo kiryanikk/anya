@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cайт визитка</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="contacts.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header id="top">
+    <div class="wrap header-row">
+      <nav aria-label="Основное меню">
+        <a href="#home">Главная</a>
+        <a href="#about">Обо мне</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section id="home" class="wrap hero">
+      <div>
+        <p class="small">Привет, я</p>
+        <h1>Аня<span>.</span></h1>
+        <p class="intro">Рада видеть тебя здесь! Это моя небольшая личная страница, на которой можно узнать меня чуть лучше и связаться со мной.</p>
+        <a class="button" href="#about">Познакомиться поближе</a>
+      </div>
+      <div class="portrait"><img src="img/anna.jpg" alt="Портрет Анны" width="994" height="1300"></div>
+    </section>
+    <section id="about" class="band">
+      <div class="wrap about">
+        <h2>Немного обо мне</h2>
+        <div>
+          <p>Меня зовут Аня. Я люблю, когда с человеком можно просто поговорить обо всём на свете, посмеяться над какой-нибудь мелочью или спокойно помолчать, не чувствуя неловкости.</p>
+          <p>Мне кажется, что именно из таких обычных моментов и складывается жизнь. Я ценю искренность, хорошее чувство юмора и людей, рядом с которыми можно быть собой. Не хочется рассказывать о себе только сухими фактами, поэтому пусть эта страница будет просто небольшим знакомством со мной.</p>
+        </div>
+      </div>
+    </section>
+    <section id="gallery" class="wrap section">
+      <h2>Галерея</h2>
+      <div class="gallery">
+        <figure><a href="img/photo_1_2026-12-16_17-04-28.jpg" target="_blank" rel="noopener"><img class="gallery-photo" src="img/photo_1_2026-12-16_17-04-28.jpg" alt="Интерьер с лепниной" width="960" height="1280"></a></figure>
+        <figure><a href="img/photo_2_2026-12-16_17-04-28.jpg" target="_blank" rel="noopener"><img class="gallery-photo" src="img/photo_2_2026-12-16_17-04-28.jpg" alt="Закат над рекой" width="960" height="1280"></a></figure>
+        <figure><a href="img/photo_3_2026-12-16_17-04-28.jpg" target="_blank" rel="noopener"><img class="gallery-photo" src="img/photo_3_2026-12-16_17-04-28.jpg" alt="Храм в вечернем свете" width="960" height="1280"></a></figure>
+      </div>
+    </section>
+    <section id="contacts" class="band">
+      <div class="wrap contact-grid">
+        <div><h2>Написать мне</h2><p>Если хочешь связаться со мной, оставь своё имя, почту и сообщение.</p><p class="contact-line"><a id="email-link" href="mailto:anya@anya.ru">Email</a><br><a id="phone-link" href="tel:+79999999999">Телефон</a></p></div>
+        <form id="message-form" novalidate>
+          <label for="name">Имя</label><input id="name" name="name" autocomplete="name" required placeholder="Как тебя зовут?">
+          <label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="name@example.ru">
+          <label for="message">Сообщение</label><textarea id="message" name="message" rows="4" required placeholder="Твоё сообщение"></textarea>
+          <button class="button" type="submit">Отправить</button>
+          <p id="status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-row"><span>© 2026</span><div class="socials">
+    <a id="vk" href="https://vk.ru/s_nezhh" aria-label="ВКонтакте" title="ВКонтакте"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h4c.5 4 2.5 7 4 8V6h4v5c1.5-.5 3.5-2.5 4.5-5H22c-.7 3-2.8 5.5-4.5 6.7 1.8 1 4 3.5 4.7 5.3h-4c-1.2-2-2.5-3.3-4.2-3.8V18h-1C6 18 3 13 2 6z"/></svg></a>
+    <a id="tg" href="https://t.me/s_nezh" aria-label="Telegram" title="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 2 10.5c-.7.3-.7.8.1 1l4.8 1.5 2 6c.2.6.5.7 1 .2l2.7-2.5 5 3.7c.5.3 1 .1 1.1-.6L22 4c.2-.8-.2-1.2-1-1zm-12 10 9.3-6.2-7.7 7.5-.7 3.1z"/></svg></a>
+  </div></div></footer>
+</body>
+</html>
